@@ -1,0 +1,72 @@
+PADDOCK PAINT
+Copyright (c) 2026 Dalien. All rights reserved.
+
+(Wersja polska jest niżej.)
+
+YOU MAY
+  - use Paddock Paint for free, on as many of your computers as you like
+  - publish the mods, liveries and images you make with it, also on paid
+    pages such as Patreon. They are your work and you do not have to ask.
+    A mention of Paddock Paint is welcome, but not required.
+  - change the program for your own private use
+  - show it in videos, streams and articles
+  - share a link to the original download page
+
+YOU MAY NOT, without written permission from Dalien
+  - upload Paddock Paint, or any part of it, anywhere else
+  - publish a changed, renamed, translated or rebuilt version of it, no matter
+    how small or how large the change is
+  - use its code, interface, icon or name in another program
+  - present the program, or a changed version of it, as your own work
+  - remove or change the author's name or this file
+  - sell the program or put it behind a paywall
+
+NO WARRANTY
+  The program is provided "as is", without warranty of any kind. You use it at
+  your own risk. Keep backups of your projects.
+
+THINGS THAT BELONG TO OTHERS
+  This is an unofficial fan-made tool. It is not made, approved or supported by
+  Electronic Arts, Codemasters, Formula 1, the teams, Swofty or Simplified
+  Launcher. All names, logos and brands belong to their owners.
+  This license covers only the program itself. It gives no rights to the game,
+  its cars, textures or logos.
+  The small screenshots that show where things appear in the game come from
+  F1 25 (Electronic Arts / Codemasters). Some of them were taken from publicly
+  available videos by EA SPORTS F1, Tune, Race, Repeat!, Calum McCracken and
+  Games & Apps Tutorials.
+
+------------------------------------------------------------------------------
+
+PADDOCK PAINT
+Copyright (c) 2026 Dalien. Wszelkie prawa zastrzeżone.
+
+WOLNO
+  - używać Paddock Paint za darmo, na dowolnej liczbie swoich komputerów
+  - publikować mody, malowania i obrazy zrobione w programie, także na płatnych
+    stronach. To Twoja praca i nie musisz o nic pytać. Wzmianka o programie
+    jest mile widziana, ale nie jest wymagana.
+  - zmieniać program na własny, prywatny użytek
+  - pokazywać go w filmach, na streamach i w artykułach
+  - podawać link do oryginalnej strony pobierania
+
+BEZ PISEMNEJ ZGODY DALIENA NIE WOLNO
+  - wrzucać programu ani jego części w inne miejsca
+  - publikować wersji zmienionej, przetłumaczonej, przebudowanej albo z inną
+    nazwą, bez względu na to, jak mała lub duża jest zmiana
+  - używać kodu, wyglądu, ikony ani nazwy w innym programie
+  - podawać programu ani jego zmienionej wersji za własną pracę
+  - usuwać ani zmieniać nazwy autora i tego pliku
+  - sprzedawać programu ani udostępniać go za opłatą
+
+BEZ GWARANCJI
+  Program dostajesz takim, jaki jest, bez żadnej gwarancji. Używasz go na własną
+  odpowiedzialność. Rób kopie swoich projektów.
+
+RZECZY INNYCH
+  To nieoficjalne narzędzie zrobione przez fana. Nazwy, loga, gra, bolidy
+  i tekstury należą do swoich właścicieli. Ta licencja dotyczy tylko samego
+  programu. Pochodzenie małych zrzutów z gry jest opisane wyżej.
+
+If the two versions differ, the English one applies.
+W razie różnic obowiązuje wersja angielska.
